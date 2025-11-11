@@ -191,5 +191,5 @@ terraform.tfvars
 ## 👨‍💻 Author
 **Hamza Abdellah**  
 DevOps Engineer | AWS | Terraform | CI/CD  | Docker |K8S
-📧 hamza@example.com  
+📧 h.abdellah1@yahoo.com
 🔗 [GitHub](https://github.com/Hamza-Abdellah) • [LinkedIn](https://www.linkedin.com/in/hamza-abdellah/)
